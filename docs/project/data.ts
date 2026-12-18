@@ -21,6 +21,12 @@ export const NAV_DATA: NavData[] = [
         desc: '实时同步最新官网代码更新',
         link: 'https://dev.mcjpg.org/',
       },
+      {
+        icon: '/logo.png',
+        title: '找服网',
+        desc: '精选社区成员服',
+        link: 'https://nav.mcjpg.org/',
+      },
     ],
   },
   {
