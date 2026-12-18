@@ -123,9 +123,9 @@ const community = [
   },
   {
     avatar: '/teammate/xiaosan.jpg',
-    name: '小伞',
+    name: '小傘',
     title: '宣傳',
-    desc: '掌社群推廣，剪輯影像',
+    desc: '司社群推廣，兼掌剪輯影片',
   },
   {
     avatar: '/teammate/ZRIZE.jpg',
