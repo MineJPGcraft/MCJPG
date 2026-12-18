@@ -53,7 +53,7 @@ export const NAV_DATA: NavData[] = [
       {
         icon: '/logo.png',
         title: 'Devop Platform',
-        desc: 'Get a free subdomain and community passport login integration',
+        desc: 'Self-service community passport login integration',
         link: 'https://dash.mcjpg.dev/',
       },
       {
@@ -141,6 +141,12 @@ export const NAV_DATA: NavData[] = [
         title: 'UniBot',
         desc: 'A new generation of group-server interconnection bot',
         link: 'https://bot.mcjpg.dev/',
+      },
+      {
+        icon: '/logo_AI.png',
+        title: 'AI Inspection',
+        desc: 'AI moderation for QQ group messages',
+        link: 'https://github.com/MineJPGcraft/astrbot_plugin_AI-Inspection',
       },
       {
         icon: '/icons/project/bot.jpg',

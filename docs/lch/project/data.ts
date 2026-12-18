@@ -53,7 +53,7 @@ export const NAV_DATA: NavData[] = [
       {
         icon: '/logo.png',
         title: 'Devop Platform',
-        desc: '可取免費之次級域名及社群通行證登入',
+        desc: '自主接入社群通行證登入',
         link: 'https://dash.mcjpg.dev/',
       },
       {
@@ -141,6 +141,12 @@ export const NAV_DATA: NavData[] = [
         title: 'UniBot',
         desc: '新一代群服互聯',
         link: 'https://bot.mcjpg.dev/',
+      },
+      {
+        icon: '/logo_AI.png',
+        title: 'AI Inspection',
+        desc: 'QQ群訊息AI審校',
+        link: 'https://github.com/MineJPGcraft/astrbot_plugin_AI-Inspection',
       },
       {
         icon: '/icons/project/bot.jpg',
