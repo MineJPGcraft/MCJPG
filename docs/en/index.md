@@ -13,22 +13,15 @@ hero:
     - text: Join Group
       link: https://qm.qq.com/q/bAZle5ABzy
     - theme: sponsor
-      text: MC Nav
-      link: /en/nav/
+      text: Find Servers
+      link: https://nav.mcjpg.org
     - theme: sponsor
-      text: Columns
-      link: /en/press/
+      text: MC Nav Site
+      link: https://nav.mcjpg.org/nav
     - theme: sponsor
       text: MCFlare Forum
       link: https://www.mcflare.com
 
-features:
-  - icon:
-      src: /logo.png
-    title: Instruction
-    details: Please go to the Chinese page for the list of servers
-    link: /
-    linkText: Go!
 
 ---
 

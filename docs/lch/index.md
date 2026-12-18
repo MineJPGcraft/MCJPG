@@ -13,22 +13,15 @@ hero:
     - text: 進組織群組
       link: https://qm.qq.com/q/bAZle5ABzy
     - theme: sponsor
-      text: 社區礦藝索引
-      link: /lch/nav/
+      text: 尋服遊玩
+      link: https://nav.mcjpg.org
     - theme: sponsor
-      text: 組織專欄
-      link: /lch/press/
+      text: 礦藝索引站
+      link: https://nav.mcjpg.org/nav
     - theme: sponsor
       text: MCFlare社區
       link: https://www.mcflare.com
 
-features:
-  - icon:
-      src: /logo.png
-    title: 警之
-    details: 往白界，可阅诸人服表
-    link: /
-    linkText: 往之
 
 ---
 

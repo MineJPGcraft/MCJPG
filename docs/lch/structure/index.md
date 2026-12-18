@@ -62,7 +62,7 @@ const developer = [
     avatar: '/teammate/gufan.jpg',
     name: '孤帆',
     title: '技術支援',
-    desc: 'Python營造｜UniBot主事',
+    desc: 'Python營造 | UniBot主事',
   },
   {
     avatar: '/teammate/wangyupu.png',

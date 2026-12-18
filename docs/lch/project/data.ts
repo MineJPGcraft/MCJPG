@@ -145,7 +145,7 @@ export const NAV_DATA: NavData[] = [
       {
         icon: '/logo_AI.png',
         title: 'AI Inspection',
-        desc: 'QQ群消息AI審核',
+        desc: 'QQ群訊息AI審校',
         link: 'https://github.com/MineJPGcraft/astrbot_plugin_AI-Inspection',
       },
       {

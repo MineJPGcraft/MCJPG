@@ -13,18 +13,17 @@ hero:
     - text: 加入社区群组
       link: https://qm.qq.com/q/bAZle5ABzy
     - theme: sponsor
-      text: 社区MC导航
-      link: /nav/
+      text: 找服玩
+      link: https://nav.mcjpg.org
     - theme: sponsor
-      text: 组织专栏
-      link: /press/
+      text: MC导航站
+      link: https://nav.mcjpg.org/nav
     - theme: sponsor
       text: MCFlare社区
       link: https://www.mcflare.com
 
 
 ---
-<ServerList />
 
 <style>
 /*爱的魔力转圈圈*/
