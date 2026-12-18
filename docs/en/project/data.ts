@@ -21,6 +21,12 @@ export const NAV_DATA: NavData[] = [
         desc: 'Syncs the latest official website code updates in real-time',
         link: 'https://dev.mcjpg.org/',
       },
+      {
+        icon: '/logo.png',
+        title: 'Server Finder',
+        desc: 'Curated community member servers',
+        link: 'https://nav.mcjpg.org/',
+      },
     ],
   },
   {
