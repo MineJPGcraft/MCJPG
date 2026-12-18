@@ -378,15 +378,15 @@ export const NAV_DATA: NavData[] = [
     items: [
       {
         icon: '/logo.png',
-        title: 'MCJPG组织',
-        desc: 'MCJPG组织官网',
-        link: 'https://mcjpg.org',
+        title: 'MCJPG找服网',
+        desc: '社区精选成员服',
+        link: 'https://nav.mcjpg.org',
       },
       {
         icon: '/icons/nav/服务器门户/MSCPO.webp',
         title: 'MSCPO',
         desc: '一个服务器集体宣传组织',
-        link: 'https://mscpo.top/',
+        link: 'https://www.mscpo.com/',
       },
       {
         //icon: 'https://toolb.cn/favicon/minecraftservers.org',

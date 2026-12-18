@@ -22,13 +22,6 @@ hero:
       text: MCFlare社區
       link: https://www.mcflare.com
 
-features:
-  - icon:
-      src: /logo.png
-    title: 警之
-    details: 往白界，可阅诸人服表
-    link: /
-    linkText: 往之
 
 ---
 

@@ -22,13 +22,6 @@ hero:
       text: MCFlare Forum
       link: https://www.mcflare.com
 
-features:
-  - icon:
-      src: /logo.png
-    title: Instruction
-    details: Please go to the Chinese page for the list of servers
-    link: /
-    linkText: Go!
 
 ---
 
