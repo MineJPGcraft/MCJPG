@@ -21,6 +21,12 @@ export const NAV_DATA: NavData[] = [
         desc: '含最新之代碼更改',
         link: 'https://dev.mcjpg.org/',
       },
+      {
+        icon: '/logo.png',
+        title: '尋服網',
+        desc: '社群精選成員伺服器',
+        link: 'https://nav.mcjpg.org/',
+      },
     ],
   },
   {
