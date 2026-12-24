@@ -52,6 +52,18 @@ export const NAV_DATA: NavData[] = [
       },
       {
         icon: '/logo.png',
+        title: 'Mod L10n',
+        desc: 'AI模组本地化工具',
+        link: 'https://mod-l10n.mcjpg.dev/',
+      },
+      {
+        icon: '/logo.png',
+        title: 'Mod-Info Mirror',
+        desc: '模组信息加速API',
+        link: 'https://modinfo-mirror.mcjpg.dev/',
+      },
+      {
+        icon: '/logo.png',
         title: 'ServerEditor',
         desc: '快速编辑成员服服务器列表',
         link: 'https://server-editor.mcjpg.dev/',
@@ -64,8 +76,8 @@ export const NAV_DATA: NavData[] = [
       },
       {
         icon: '/logo.png',
-        title: 'Mirror',
-        desc: '自营Docker镜像服务',
+        title: 'Docker Mirror',
+        desc: 'Docker镜像服务',
         link: 'https://mirror.mcjpg.dev/',
       },
       {
