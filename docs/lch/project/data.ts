@@ -21,6 +21,12 @@ export const NAV_DATA: NavData[] = [
         desc: '含最新之代碼更改',
         link: 'https://dev.mcjpg.org/',
       },
+      {
+        icon: '/logo.png',
+        title: '尋服網',
+        desc: '精選社員之伺服器',
+        link: 'https://nav.mcjpg.org/',
+      },
     ],
   },
   {
@@ -46,6 +52,18 @@ export const NAV_DATA: NavData[] = [
       },
       {
         icon: '/logo.png',
+        title: 'Mod L10n',
+        desc: 'AI模組本地化之具',
+        link: 'https://mod-l10n.mcjpg.dev/',
+      },
+      {
+        icon: '/logo.png',
+        title: 'Mod-Info Mirror',
+        desc: '模組資訊速取之API',
+        link: 'https://modinfo-mirror.mcjpg.dev/',
+      },
+      {
+        icon: '/logo.png',
         title: 'ServerEditor',
         desc: '速編成員伺服器之列表',
         link: 'https://server-editor.mcjpg.dev/',
@@ -59,7 +77,7 @@ export const NAV_DATA: NavData[] = [
       {
         icon: '/logo.png',
         title: 'Mirror',
-        desc: '自營之Docker鏡像服務',
+        desc: 'Docker鏡像服務',
         link: 'https://mirror.mcjpg.dev/',
       },
       {

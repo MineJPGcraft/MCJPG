@@ -21,6 +21,12 @@ export const NAV_DATA: NavData[] = [
         desc: 'Syncs the latest official website code updates in real-time',
         link: 'https://dev.mcjpg.org/',
       },
+      {
+        icon: '/logo.png',
+        title: 'Server Directory',
+        desc: 'Handpicked community member servers',
+        link: 'https://nav.mcjpg.org/',
+      },
     ],
   },
   {
@@ -46,6 +52,18 @@ export const NAV_DATA: NavData[] = [
       },
       {
         icon: '/logo.png',
+        title: 'Mod L10n',
+        desc: 'AI mod localization tool',
+        link: 'https://mod-l10n.mcjpg.dev/',
+      },
+      {
+        icon: '/logo.png',
+        title: 'Mod-Info Mirror',
+        desc: 'Mod info acceleration API',
+        link: 'https://modinfo-mirror.mcjpg.dev/',
+      },
+      {
+        icon: '/logo.png',
         title: 'ServerEditor',
         desc: 'Quickly edit the member server list',
         link: 'https://server-editor.mcjpg.dev/',
@@ -59,7 +77,7 @@ export const NAV_DATA: NavData[] = [
       {
         icon: '/logo.png',
         title: 'Mirror',
-        desc: 'Self-hosted Docker image service',
+        desc: 'Docker image service',
         link: 'https://mirror.mcjpg.dev/',
       },
       {
