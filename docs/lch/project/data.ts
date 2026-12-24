@@ -76,7 +76,7 @@ export const NAV_DATA: NavData[] = [
       },
       {
         icon: '/logo.png',
-        title: 'Mirror',
+        title: 'Docker Mirror',
         desc: 'Docker鏡像服務',
         link: 'https://mirror.mcjpg.dev/',
       },
